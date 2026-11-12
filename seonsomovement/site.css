@@ -144,7 +144,7 @@ section{position:relative;padding:clamp(90px,13vh,170px) 0}
 .marks li:last-child{border:0}
 .marks li.key{color:var(--sumi-seal)}
 .never-sold{display:flex;align-items:center;justify-content:center;gap:10px;margin:18px 0 0}
-.never-sold img{width:24px;height:24px;display:block}
+.never-sold img{width:32px;height:32px;display:block}
 .never-sold span{font-family:'Nanum Myeongjo',serif;font-size:19px;color:var(--sumi-seal)}
 .center p{margin-left:auto;margin-right:auto}
 
